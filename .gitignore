@@ -1,0 +1,24 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+
+# Storage / Indexes (usually large or local)
+storage/faiss_index/
+*.faiss
+*.pkl
+
+# Local OS
+.DS_Store
+Thumbs.db
+
+# Agent internal
+.agent/
+.agents/

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-huggingface
+langchain-community
+langchain-core
+sentence-transformers
+faiss-cpu
+python-dotenv
+supabase
+langdetect
+pypdf
+pydantic
